@@ -1,2 +1,3 @@
-<h1>مهران میرزایی</h1>
-
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Mehran Mirzaee">
+</div>
